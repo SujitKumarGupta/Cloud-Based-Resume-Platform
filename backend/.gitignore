@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+
+# Environment variables
+# This file contains sensitive data like database connection strings,
+# API keys, and JWT secrets. It should NEVER be committed to Git.
+.env
+
+# Logs and other temporary files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# Build and distribution files
+/dist
+/build
+
+# Editor and OS-specific files
+.vscode
+.DS_Store
+Thumbs.db
